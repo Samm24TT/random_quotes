@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quotes</title>
+</head>
+<body>
+    
+        <div class="quotes"></div>
+
+    <script>
+        const display = document.querySelector('.quotes');
+        const quotes = [ 
+            "The purpose of our lives is to be happy.",
+            "The best way to predict the future is to create it.",
+            "The only true wisdom is in knowing you know nothing.",
+            "The mind is everything. What you think you become."
+        ]
+
+        const indexNumber = Math.floor(Math.random()*quotes.length);
+        display.textContent = quotes[indexNumber];
+
+        function showRandomQuotes() {
+        }
+
+        setInterval(()=> {
+            
+        })
+
+    </script>
+</body>
+</html>
+
